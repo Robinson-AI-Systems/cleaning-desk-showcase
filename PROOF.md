@@ -2,6 +2,14 @@
 
 Dated evidence of the product working, in plain words. Every entry below was produced by an acceptance pass whose verdicts are backed by screenshots and records; the screenshots in this repository come from those same passes. All of it ran on our practice copy with fictional companies and people — no real customer's data is ever used as test material.
 
+## December 6–7, 2026 — The assistant's two levels of access
+
+An office user with no go-ahead from the owner opened the in-app assistant in the installed Android app and got guide mode: a how-to question was answered from the product guide, and questions about records and requests to draft work were plainly refused — all at zero cost. The owner then switched that person on, and a fresh sign-in reached the full assistant; switching them off again restored guide mode, word for word. The web had already passed the same checks; the installed app now matches it.
+
+## December 6, 2026 — Access ending on its date
+
+A staff account whose access was set to end on a named date was checked before and after that date arrived: while the access was live, only the record it covered could be seen; once the date passed, that record was gone from the list and from search on desktop, on phone-width web and in the installed Android app. Restoring the access brought the record back exactly as it was.
+
 ## December 5, 2026 — Access control, proven three ways
 
 A staff account with access limited to its assigned records was checked on desktop, on phone-width web, and in the installed Android app: the allowed record opened everywhere, and the record outside its access was absent from both the list and search. In a companion pass, when a cleaner's employment at one of two companies was ended, signing in and switching to that company was refused on the spot — and the location service that follows time punches was shown, at the operating-system level, running for the surviving company's shift instead.
